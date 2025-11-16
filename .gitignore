@@ -1,0 +1,39 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+*.env
+
+# Archivos de cache y compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de Datos (CSVs, imágenes, etc.)
+# ¡IMPORTANTE! Esto ignora tu carpeta 'data'
+data/
+
+# Modelos entrenados (archivos pesados)
+# ¡IMPORTANTE! Esto ignora los modelos que generes
+*.pkl
+*.h5
+*.pth
+*.pt
+*.sav
+*.joblib
+
+# Archivos de configuración de IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de Sistema Operativo
+.DS_Store
+Thumbs.db
+
+# Logs y reportes
+*.log
+*.tmp
+*.csv # Si generas reportes en CSV que no son el dataset
